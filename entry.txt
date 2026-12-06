@@ -1,0 +1,1 @@
+My AI agent cited a source for its answer — I clicked the link, and the source was its own answer from yesterday.
